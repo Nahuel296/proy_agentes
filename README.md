@@ -1,5 +1,11 @@
 # 🤖 Analizador de Sentimientos con Contexto de Jerga (Patrón de Orquestación de Agentes)
 
+## Integrantes:
+
+- Andrés Naistat (273470)
+- Nicolás Cababie (203656)
+- Matías Nahuel Saad (251398)
+
 Este proyecto implementa un sistema de **Agentes de IA** que trabajan de manera colaborativa, siguiendo un **patrón de orquestación centralizado**, para analizar el sentimiento de textos que contienen jerga o modismos regionales (principalmente del español rioplatense).
 
 El objetivo es demostrar cómo múltiples Agentes Especializados (Analista, Investigador, Sintetizador), impulsados por un LLM (GPT-4o-mini), pueden abordar una tarea compleja.
